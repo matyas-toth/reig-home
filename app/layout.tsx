@@ -18,7 +18,7 @@ const fontMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Mátyás Tóth — Software & AI",
+  title: "Mátyás Tóth | Software & AI",
   description:
     "Software developer, AI agent engineer and product designer building useful products.",
 }

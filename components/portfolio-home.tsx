@@ -4,6 +4,7 @@ import * as React from "react"
 import {
   AiBrain03Icon,
   ArrowUpRight01Icon,
+  Blockchain04Icon,
   Briefcase02Icon,
   Github01Icon,
   Linkedin01Icon,
@@ -123,7 +124,13 @@ function Header() {
               "px-2 sm:px-3"
             )}
           >
-            <HugeiconsIcon icon={link.icon} data-icon="inline-start" />
+            <HugeiconsIcon
+              className="mr-1 text-muted-foreground"
+              icon={link.icon}
+              strokeWidth={2}
+              size={24}
+              data-icon="inline-start"
+            />
             <span className="hidden lg:inline">{link.label}</span>
             <span className="sr-only lg:hidden">{link.shortLabel}</span>
           </a>
@@ -206,7 +213,7 @@ function CategoryLabel({
 }) {
   const config = {
     consumer: { label: "Consumer", icon: SmartPhone01Icon },
-    infrastructure: { label: "Full Solutions", icon: AiBrain03Icon },
+    infrastructure: { label: "Full Solutions", icon: Blockchain04Icon },
     work: { label: "Work", icon: Briefcase02Icon },
   }[type]
 

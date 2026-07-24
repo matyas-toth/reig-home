@@ -327,7 +327,7 @@ function PortraitIntro() {
     >
       <motion.div
         variants={imageReveal}
-        className="relative min-h-0 overflow-hidden bg-muted"
+        className="relative min-h-0 overflow-hidden bg-transparent"
       >
         <Image
           src="/me.png"
